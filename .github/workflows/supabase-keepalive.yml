@@ -3,7 +3,7 @@ name: Supabase Keep Alive
 on:
   schedule:
     # 每天一次：这里示例 UTC 03:17
-    - cron: "22 5 * * *"
+    - cron: "30 5 * * *"
   workflow_dispatch:
 
 jobs:
