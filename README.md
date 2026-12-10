@@ -1,3 +1,5 @@
+yuyueMidea'org【dataSource，go-project】
+
 这是一个用于 **防止 Supabase 免费层级项目因长期闲置而进入“暂停”（Paused）状态** 的 GitHub Actions 自动化脚本。
 
 Supabase 的免费层级（Free Tier）规定，如果项目在一段时间内（通常是7天）没有收到任何 API 请求，数据库和 API 服务会自动暂停以节省资源。当用户再次访问时，需要等待几十秒甚至更长时间来“唤醒”项目（Cold Start）。
